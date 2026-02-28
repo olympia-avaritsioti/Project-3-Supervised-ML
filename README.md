@@ -36,12 +36,12 @@ Winner Model: Random Forest
         Rain=Yes Recall: 77% 
 Note: We prioritized Minority-class recall (Rain=Yes) because for travelers, catching actual rain days matters most.
 
-6.	EXPLAINABILITY (SHAP ANALYSIS)
+7.	EXPLAINABILITY (SHAP ANALYSIS)
 Using SHAP values, we identified the key risk drivers:
 •	Higher Rain Probability: Higher humidity, more cloud cover, and stronger wind gusts.
 •	Lower Rain Probability: Higher pressure and more sunshine.
 
-7.	INSTALLATION & REQUIREMENTS
+8.	INSTALLATION & REQUIREMENTS
 To run the analysis, the following Python libraries are required:
 import pandas as pd
 import numpy as np
@@ -67,6 +67,6 @@ from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier
 from sklearn.svm import SVC
 from sklearn.metrics import classification_report, accuracy_score, f1_score
 
-8.	LIMITATIONS & FUTURE STEPS
+9.	LIMITATIONS & FUTURE STEPS
 •	Current Limitations: Random split (not time-based) and location removal.
 •	Future Improvements: Time-based validation, probability calibration, and testing persistence features. 
