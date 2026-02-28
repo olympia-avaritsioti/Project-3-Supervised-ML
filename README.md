@@ -1,7 +1,8 @@
 # Third-project
 Dataset source:([https://www.kaggle.com/datasets/vincentcornlius/sales-orders/data](https://www.kaggle.com/datasets/jsphyg/weather-dataset-rattle-package/data))
 
-Team:Avaritsioti Olympia, Zervos Theologos,Zippidis Georgios , Samara Georgia
+Team: Riders of the Storm
+Avaritsioti Olympia, Zervos Theologos,Zippidis Georgios , Samara Georgia
 
 Scope: 3nd Project of Bootcamp Data Science at Big Blue Data Academy
 
